@@ -10,7 +10,7 @@
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/StarLord1Art/Link-App.git
+git clone https://github.com/StarLord1Art/Link-App.git .
 ```
 
 ### 2. Запуск фронтенда
